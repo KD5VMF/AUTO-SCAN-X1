@@ -1,0 +1,37 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" rx="20" fill="#08111c"/>
+<g font-family="Arial,sans-serif">
+<text x="600" y="55" text-anchor="middle" fill="#42ceff" font-size="36" font-weight="bold">AUTO-SCAN X1 WIRING</text>
+<rect x="55" y="130" width="330" height="360" rx="15" fill="#142436" stroke="#64748b" stroke-width="2"/>
+<rect x="815" y="130" width="330" height="360" rx="15" fill="#142436" stroke="#42ceff" stroke-width="2"/>
+<text x="220" y="175" text-anchor="middle" fill="white" font-size="25" font-weight="bold">VEHICLE OBD-II</text>
+<text x="980" y="170" text-anchor="middle" fill="#42ceff" font-size="25" font-weight="bold">WAVESHARE 4.3B</text>
+<text x="980" y="199" text-anchor="middle" fill="#94a3b8" font-size="18">Onboard CAN transceiver</text>
+<g stroke-width="6" fill="none">
+<path d="M385 235H815" stroke="#fbbf24"/>
+<path d="M385 305H815" stroke="#34d399"/>
+<path d="M385 375H815" stroke="#94a3b8"/>
+<path d="M385 445H540" stroke="#ef4444"/>
+<path d="M530 433L550 457M550 433L530 457" stroke="#ef4444"/>
+</g>
+<g font-size="23" fill="white">
+<text x="85" y="243">6 - CAN HIGH</text>
+<text x="85" y="313">14 - CAN LOW</text>
+<text x="85" y="383">5 - SIGNAL GND</text>
+<text x="85" y="453">16 - BATTERY +</text>
+<text x="845" y="243">CAN-H</text>
+<text x="845" y="313">CAN-L</text>
+<text x="845" y="383">CAN GND*</text>
+</g>
+<text x="585" y="453" font-size="20" fill="#ef4444">NOT CONNECTED</text>
+<text x="600" y="215" text-anchor="middle" font-size="18" fill="#fbbf24">CAN HIGH</text>
+<text x="600" y="285" text-anchor="middle" font-size="18" fill="#34d399">CAN LOW</text>
+<rect x="815" y="535" width="330" height="65" rx="10" fill="#153d38" stroke="#34d399"/>
+<text x="980" y="573" text-anchor="middle" fill="#34d399" font-size="23">USB POWER BANK</text>
+<path d="M980 535V490" stroke="#34d399" stroke-width="5"/>
+<text x="55" y="540" fill="#fbbf24" font-size="25" font-weight="bold">CAN TERMINATION: OFF</text>
+<text x="55" y="575" fill="#94a3b8" font-size="18">Do not add a 120-ohm resistor to the vehicle bus.</text>
+<text x="600" y="645" text-anchor="middle" fill="#94a3b8" font-size="18">*Verify the CAN reference ground and terminal labels for your board revision.</text>
+<text x="600" y="675" text-anchor="middle" fill="#94a3b8" font-size="17">Logical wiring diagram - not a physical screw-terminal layout.</text>
+</g>
+</svg>

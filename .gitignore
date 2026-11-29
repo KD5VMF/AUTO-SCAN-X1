@@ -1,0 +1,16 @@
+﻿build/
+backups/
+vendor/
+logs/
+*.bin
+*.elf
+*.map
+*.zip
+*.log
+*.pem
+*.key
+.env
+.env.*
+credentials*
+secrets*
+.vscode/

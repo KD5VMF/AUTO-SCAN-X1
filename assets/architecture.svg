@@ -1,0 +1,35 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="740" viewBox="0 0 1100 740">
+<rect width="1100" height="740" rx="20" fill="#08111c"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="550" y="48" font-size="34" font-weight="bold" fill="#42ceff">SYSTEM ARCHITECTURE</text>
+<g fill="#142436" stroke="#42ceff" stroke-width="2">
+<rect x="300" y="80" width="500" height="70" rx="12"/>
+<rect x="300" y="190" width="500" height="70" rx="12"/>
+<rect x="300" y="300" width="500" height="70" rx="12"/>
+<rect x="300" y="410" width="500" height="90" rx="12"/>
+<rect x="40" y="575" width="310" height="105" rx="12"/>
+<rect x="395" y="575" width="310" height="105" rx="12"/>
+<rect x="750" y="575" width="310" height="105" rx="12"/>
+</g>
+<g stroke="#34d399" stroke-width="4" fill="none">
+<path d="M550 150V190M550 260V300M550 370V410"/>
+<path d="M550 500V540H195V575M550 540V575M550 540H905V575"/>
+</g>
+<g fill="white" font-size="24" font-weight="bold">
+<text x="550" y="122">VEHICLE ECU</text>
+<text x="550" y="232">CAN TRANSCEIVER / TWAI</text>
+<text x="550" y="342">ISO-TP TRANSPORT</text>
+<text x="550" y="445">OBD-II DIAGNOSTIC ENGINE</text>
+<text x="195" y="615">LVGL TOUCH UI</text>
+<text x="550" y="615">SD RECORDER</text>
+<text x="905" y="615">PREFERENCES</text>
+</g>
+<g fill="#94a3b8" font-size="18">
+<text x="550" y="480">PID discovery - sensors - DTCs - VIN</text>
+<text x="195" y="650">15 diagnostic windows</text>
+<text x="550" y="650">CSV vehicle data</text>
+<text x="905" y="650">Persistent settings</text>
+</g>
+<text x="550" y="715" fill="#34d399" font-size="18">READ-ONLY DIAGNOSTIC REQUESTS</text>
+</g>
+</svg>

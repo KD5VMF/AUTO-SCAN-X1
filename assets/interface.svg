@@ -1,0 +1,41 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<rect width="800" height="480" rx="10" fill="#08111c"/>
+<g font-family="Arial,sans-serif">
+<rect width="800" height="58" fill="#102033"/>
+<text x="18" y="37" fill="#42ceff" font-size="29" font-weight="bold">AUTO-SCAN X1</text>
+<text x="780" y="33" text-anchor="end" font-size="15" fill="#ef6464">NOT CONNECTED</text>
+<rect x='18' y='70' width='244' height='60' rx='8' fill='#142436' stroke='#42ceff' stroke-width='2'/>
+<text x='140' y='106' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>DIGITAL DASHBOARD</text>
+<rect x='278' y='70' width='244' height='60' rx='8' fill='#142436' stroke='#42e6a0' stroke-width='2'/>
+<text x='400' y='106' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>ANALOG GAUGES</text>
+<rect x='538' y='70' width='244' height='60' rx='8' fill='#142436' stroke='#42ceff' stroke-width='2'/>
+<text x='660' y='106' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>ENGINE DATA</text>
+<rect x='18' y='142' width='244' height='60' rx='8' fill='#142436' stroke='#fbbf24' stroke-width='2'/>
+<text x='140' y='178' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>FUEL SYSTEM</text>
+<rect x='278' y='142' width='244' height='60' rx='8' fill='#142436' stroke='#ef6464' stroke-width='2'/>
+<text x='400' y='178' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>TEMPERATURES</text>
+<rect x='538' y='142' width='244' height='60' rx='8' fill='#142436' stroke='#42ceff' stroke-width='2'/>
+<text x='660' y='178' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>ELECTRICAL</text>
+<rect x='18' y='214' width='244' height='60' rx='8' fill='#142436' stroke='#ef6464' stroke-width='2'/>
+<text x='140' y='250' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>TROUBLE CODES</text>
+<rect x='278' y='214' width='244' height='60' rx='8' fill='#142436' stroke='#fbbf24' stroke-width='2'/>
+<text x='400' y='250' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>FREEZE FRAME</text>
+<rect x='538' y='214' width='244' height='60' rx='8' fill='#142436' stroke='#42e6a0' stroke-width='2'/>
+<text x='660' y='250' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>EMISSIONS</text>
+<rect x='18' y='286' width='244' height='60' rx='8' fill='#142436' stroke='#42ceff' stroke-width='2'/>
+<text x='140' y='322' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>LIVE GRAPHS</text>
+<rect x='278' y='286' width='244' height='60' rx='8' fill='#142436' stroke='#42ceff' stroke-width='2'/>
+<text x='400' y='322' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>CAN ANALYZER</text>
+<rect x='538' y='286' width='244' height='60' rx='8' fill='#142436' stroke='#42e6a0' stroke-width='2'/>
+<text x='660' y='322' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>DATA RECORDER</text>
+<rect x='18' y='358' width='244' height='60' rx='8' fill='#142436' stroke='#fbbf24' stroke-width='2'/>
+<text x='140' y='394' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>VEHICLE INFO</text>
+<rect x='278' y='358' width='244' height='60' rx='8' fill='#142436' stroke='#94a3b8' stroke-width='2'/>
+<text x='400' y='394' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>SETTINGS</text>
+<rect x='538' y='358' width='244' height='60' rx='8' fill='#142436' stroke='#42ceff' stroke-width='2'/>
+<text x='660' y='394' text-anchor='middle' fill='#f2f7ff' font-size='16' font-weight='bold'>SYSTEM INFO</text>
+<rect y="440" width="800" height="40" fill="#102033"/>
+<text x="18" y="465" fill="#94a3b8" font-size="14">REAL OBD-II DIAGNOSTICS</text>
+<text x="780" y="465" text-anchor="end" fill="#42ceff" font-size="14">V2.1</text>
+</g>
+</svg>
